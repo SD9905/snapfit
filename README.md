@@ -29,7 +29,7 @@ At any point during the build, if the next part stays outside the view, an edge 
 
 ## Demo video
 
-Demo video (YouTube): _placeholder — link will be added after the upload is approved._
+Demo video (YouTube): [SnapFit — Hands-Free AR Furniture Assembly Coach for SPECS](https://youtu.be/F_9f78U4uic)
 
 ## How to run in Lens Studio 5.26
 
